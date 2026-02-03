@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Playwrite NZ Basic", cursive;
+}
+
+
+.logo-wrap{
+    display: flex;
+    gap:5px ;
+    align-items: center;
+}
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    align-items: center;
+}
+
+.nav-items{
+    list-style:none ;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #6b7280;
+}
+.logo-icon{
+    color: #16a34a;
+    font-size: 30px;
+    
+}
+
+.hero-container{
+    padding: 50px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-grow: 1;
+    flex-basis: 50%;
+}
+
+.hero-text-tag{
+    background-color: #e5e7eb;
+    color: #6b7280;
+    width: fit-content;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.hero-heading{
+    font-size: 50px;
+    
+}
+
+.hero-paragraph{
+    color: #4b5563;
+}
+
+.hero-list{
+    list-style: none;
+    color: #4b5563;
+}
+.hero-her{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.hero-her i{
+color: #16a34a;
+}
+
+.primary-btn{
+     display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #16a34a;
+    padding: 12px 20px;
+    border-radius: 7px;
+}
+.outline-btn{
+     display: inline-block;
+    text-decoration: none;
+    padding: 10px 20px;
+    color: black;
+    border-radius: 7px;
+    border: 1px solid #e5e7eb;
+}
+
+.hero-btn-wrap{
+    display: flex;
+    gap: 20px;
+}
+
+
+.hero-image{
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.How-it-works{
+    background-color: #e0f2f1;
+    padding: 50px 20px;
+}
+
+.how-it-works-title{
+    text-align: center;
+}
+
+.how-it-works-title h3 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.how-it-works-title p{
+    color: #4b5563;
+}
+
+.how-it-works-cards-container{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.how-it-works-cards{
+    background-color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.card-icon{
+    display: flex;
+    background-color:#e0f2f1;
+    width: 32px;
+    height: 32px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    color: #059669;
+
+}
+
+.everything-you-need{
+    padding: 50px 20px;
+}
+
+.everything-you-need-title{
+    text-align: center;
+}
+
+.everything-you-need-title h3 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.everything-you-need-title p{
+    color: #4b5563;
+}
+
+.everything-you-need-card-container{
+     display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.everything-you-need-card{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+
+}
+
+.everything-you-need-card h4{
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.everything-you-need-card p{
+    color: #4b5563;
+}
+
+.everything-you-need-card ul{
+    color: #4b5563;
+    list-style: none;
+}
+
+.cta-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.cta-card{
+    background-color: #16a34a;
+    max-width: 700px;
+    width: 100%;
+    padding: 60px 40px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.cta-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    opacity: 0.95;
+    color: white;
+}
+
+.cta-card h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.cta-card button{
+    background-color: #ffffff;
+    color: #000000;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.footer{
+    text-align: center;
+    color: #333333;
+    font-size: 14px;
+    padding: 30px 20px;
+}
+
+.footer{
+    margin-bottom: 8px;
+}
